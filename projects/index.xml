@@ -1,21 +1,171 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Academic Projects on Saikat Bera</title><link>http://berasaikat.github.io/projects/</link><description>Recent content in Academic Projects on Saikat Bera</description><generator>Hugo -- gohugo.io</generator><language>en</language><copyright>© 2025</copyright><lastBuildDate>Mon, 13 Jun 2022 20:55:37 +0100</lastBuildDate><atom:link href="http://berasaikat.github.io/projects/index.xml" rel="self" type="application/rss+xml"/><item><title>Artistic Image Fusion: A Code Implementation Study of Painterly Harmonization Algo</title><link>http://berasaikat.github.io/projects/cv/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>http://berasaikat.github.io/projects/cv/</guid><description>Code implementation of &lt;a
-href="https://arxiv.org/pdf/1804.03189.pdf"
-target="_blank"
->Deep Painterly Harmonization (Luan et al., 2018)&lt;/a>, an innovative algorithm for seamless integration of photos into paintings that enhances local statistical consistency, enabling superior results compared to traditional photo compositing and global stylization techniques.</description></item><item><title>Exploratory Data Analysis on different data sets in R</title><link>http://berasaikat.github.io/projects/eda/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>http://berasaikat.github.io/projects/eda/</guid><description>&lt;p>I&amp;rsquo;ve done these exploratory data analysis using R while pursuing my B.Sc. Statistics degree from Presidency University, Kolkata in forms of assignments under our Professor Dr. Atanu Kumar Ghosh. I have broken down these assignment done over the years into 6 reports for easier read. Please check them out:-&lt;/p>
-&lt;ul>
-&lt;li>Chicago&lt;/li>
-&lt;li>econ&lt;/li>
-&lt;li>autompg&lt;/li>
-&lt;li>Abalone&lt;/li>
-&lt;li>SENIC&lt;/li>
-&lt;li>birthwt&lt;/li>
-&lt;/ul></description></item><item><title>Exploring Supervised Learning Techniques: A Comparative Study of Decision Trees, Naive Bayes, and Ensemble Models</title><link>http://berasaikat.github.io/projects/ml/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>http://berasaikat.github.io/projects/ml/</guid><description>I conducted a performance analysis of two classifiers and two ensemble classifiers: one utilizing bagging with Decision Trees and the other employing boosting with Decision Stumps. This analysis was carried out on the ”Bank Marketing Data Set”. The primary objective of this classification task was to predict whether clients would subscribe to a term deposit.</description></item><item><title>Image Classification with Artificial Newral Network and Convolutional Neural Network using MNIST and Fashion MNIST Data Set</title><link>http://berasaikat.github.io/projects/mnist/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>http://berasaikat.github.io/projects/mnist/</guid><description>&lt;a
-href="https://en.wikipedia.org/wiki/MNIST_database"
-target="_blank"
->The MNIST database&lt;/a> (Modified National Institute of Standards and Technology database) is a large database of handwritten digits that is commonly used as a first test for new classification algorithms. We follow this tradition to investigate the performance of &lt;em>Artificial Neural Networks&lt;/em> of different complexity on MNIST. However, since MNIST is too easy for accessing the full power of modern machine learning algorithms (&lt;em>Convolutional Neural Network&lt;/em>) we will extend our analysis to the recently introduced, harder &lt;a
-href="https://github.com/zalandoresearch/fashion-mnist"
-target="_blank"
->Fashion-MNIST dataset&lt;/a>.</description></item><item><title>Predicting Unplanned ICU Admissions: An NLP-Based Approach</title><link>http://berasaikat.github.io/projects/nlp/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>http://berasaikat.github.io/projects/nlp/</guid><description>This project is dependent on &lt;a
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Research on Saikat Bera</title><link>https://berasaikat.github.io/projects/</link><description>Recent content in Research on Saikat Bera</description><generator>Hugo -- gohugo.io</generator><language>en</language><copyright>© 2026 Saikat Bera</copyright><atom:link href="https://berasaikat.github.io/projects/index.xml" rel="self" type="application/rss+xml"/><item><title>Choosing a metric for readmission prediction</title><link>https://berasaikat.github.io/projects/nlp/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://berasaikat.github.io/projects/nlp/</guid><description>&lt;p>Which model would you pick if the goal were to catch more unplanned readmissions? My results changed depending on whether I compared ranking quality or the share of positive cases detected.&lt;/p>
+&lt;h2 class="relative group">Defining the outcome
+&lt;div id="defining-the-outcome" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700 !no-underline" href="#defining-the-outcome" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>I linked discharge notes to hospital admissions in &lt;a
 href="https://physionet.org/content/mimiciii/1.4/"
 target="_blank"
->the MIMIC-III database&lt;/a>, which encompasses clinical data from patients admitted to critical care units at the Beth Israel Deaconess Medical Center between 2001 and 2012. I conducted a comparative analysis of Machine Learning, Deep Learning, and Natural Language Processing models applied to discharge text notes to predict unplanned hospital readmissions.</description></item><item><title>Shiny Dashboard using World Happiness and Corruption 2015-2020 Dataset</title><link>http://berasaikat.github.io/projects/whac/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>http://berasaikat.github.io/projects/whac/</guid><description>This is a Shiny Dashboard on the World Happiness and Corruption (2015-2020) data set, which I made for my DG1107: Visualisation course under my professor, Dr. Sourish Das, during the 1st semester of my M.Sc. in Data Science at the Chennai Mathematical Institute</description></item><item><title>Time Series Analysis of TCS Stock Prices from 2002 to 2021</title><link>http://berasaikat.github.io/projects/tsatcs/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>http://berasaikat.github.io/projects/tsatcs/</guid><description>I have performed a time series analysis of the stock prices of Tata Consultancy Services from 2002 to 2021. I have started by visualising the data. And then I fitted models like &lt;em>&lt;strong>an autoregressive integrated moving average (ARIMA) model, Vector autoregression (VAR), SARIMA (seasonal ARIMA) model, Unobserved components model (UCM), and Dynamic Factor models&lt;/strong>&lt;/em></description></item></channel></rss>
+>MIMIC-III&lt;/a>. My code excluded elective returns and labelled an admission positive when the next qualifying hospital admission occurred less than 30 days after discharge.&lt;/p></description></item><item><title>Who subscribes to a term deposit?</title><link>https://berasaikat.github.io/projects/ml/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://berasaikat.github.io/projects/ml/</guid><description>&lt;p>A model that predicts “no” for everyone would score &lt;strong>88.73% accuracy&lt;/strong> on this test set. Of 10,297 customers, only 1,160 subscribed. That imbalance makes accuracy a poor guide to how useful the model is for finding subscribers.&lt;/p>
+&lt;h2 class="relative group">Looking beyond accuracy
+&lt;div id="looking-beyond-accuracy" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700 !no-underline" href="#looking-beyond-accuracy" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>I used a stratified split to compare decision trees, naïve Bayes, bagging and boosted decision stumps. The tuned boosting model achieved 90.11% accuracy. Its precision on subscribers was 73.05%, but its recall was only 19.40%.&lt;/p></description></item><item><title>Implementing painterly harmonisation</title><link>https://berasaikat.github.io/projects/cv/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://berasaikat.github.io/projects/cv/</guid><description>&lt;p>I implemented the &lt;a
+href="https://arxiv.org/abs/1804.03189"
+target="_blank"
+>Deep Painterly Harmonization method by Luan and colleagues&lt;/a>. The problem is local. A pasted object can have the right overall colours and still stand out because its texture differs from the surrounding brushwork.&lt;/p>
+&lt;p>I matched features of the inserted object to patches in the painting and propagated those matches across network layers. The reconstruction below shows how the balloon picks up the texture of its surroundings.&lt;/p>
+&lt;p>
+&lt;figure>
+&lt;img class="my-0 rounded-md" loading="lazy" alt="A multicoloured hot-air balloon reconstructed against a densely textured black-and-white painting" src="https://berasaikat.github.io/project/painterly.png">
+&lt;/figure>
+&lt;/p></description></item><item><title>Happiness and corruption indicators, 2015–2020</title><link>https://berasaikat.github.io/projects/whac/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://berasaikat.github.io/projects/whac/</guid><description>&lt;p>For my visualisation course at Chennai Mathematical Institute, I built a Shiny dashboard for exploring how country-level indicators vary across years and continents.&lt;/p>
+&lt;p>One way to use it is to plot government trust against happiness scores, then compare the distributions across continents. A relationship across countries can look quite different within a region. The dashboard lets readers explore these associations without implying a causal link.&lt;/p>
+&lt;p>&lt;a
+href="https://saikatbera.shinyapps.io/Shiny-World-Happiness-and-Corruption-2015-2020/"
+target="_blank"
+>Open the Shiny dashboard&lt;/a> · &lt;a
+href="https://github.com/berasaikat/world-happiness-and-corruption-2015-2020/blob/main/Doc/Graphical-Analysis-with-R.pdf"
+target="_blank"
+>Read the report&lt;/a> · &lt;a
+href="https://github.com/berasaikat/world-happiness-and-corruption-2015-2020"
+target="_blank"
+>Explore the R code&lt;/a>&lt;/p></description></item><item><title>Six statistical investigations in R</title><link>https://berasaikat.github.io/projects/eda/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://berasaikat.github.io/projects/eda/</guid><description>&lt;p>How strongly does a car’s weight relate to fuel economy? Across the 398 observations in the Auto MPG data, I calculated a Pearson correlation of &lt;strong>−0.83&lt;/strong> between weight and miles per gallon. Heavier cars generally travelled fewer miles per gallon. This comparison leaves out factors such as engine size and model year.&lt;/p>
+&lt;h2 class="relative group">Reports from my statistics degree
+&lt;div id="reports-from-my-statistics-degree" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700 !no-underline" href="#reports-from-my-statistics-degree" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;ul>
+&lt;li>&lt;a
+href="https://github.com/berasaikat/Exploratory-Data-Analysis-on-different-data-sets-in-R/blob/main/Doc/auto-mpg/auto-mpg-report.pdf"
+target="_blank"
+>Auto MPG report (PDF)&lt;/a>&lt;/li>
+&lt;li>&lt;a
+href="https://github.com/berasaikat/Exploratory-Data-Analysis-on-different-data-sets-in-R/blob/main/Doc/Chicago/Chicago-report.pdf"
+target="_blank"
+>Chicago report (PDF)&lt;/a>&lt;/li>
+&lt;li>&lt;a
+href="https://github.com/berasaikat/Exploratory-Data-Analysis-on-different-data-sets-in-R/blob/main/Doc/econ/econ-report.pdf"
+target="_blank"
+>Economics report (PDF)&lt;/a>&lt;/li>
+&lt;li>&lt;a
+href="https://github.com/berasaikat/Exploratory-Data-Analysis-on-different-data-sets-in-R/blob/main/Doc/Abalone/Abalone-report.pdf"
+target="_blank"
+>Abalone report (PDF)&lt;/a>&lt;/li>
+&lt;li>&lt;a
+href="https://github.com/berasaikat/Exploratory-Data-Analysis-on-different-data-sets-in-R/blob/main/Doc/SENIC/SENIC-report.pdf"
+target="_blank"
+>SENIC report (PDF)&lt;/a>&lt;/li>
+&lt;li>&lt;a
+href="https://github.com/berasaikat/Exploratory-Data-Analysis-on-different-data-sets-in-R/blob/main/Doc/birthwt/birthwt-report.pdf"
+target="_blank"
+>Birth weight report (PDF)&lt;/a>&lt;/li>
+&lt;/ul>
+&lt;p>&lt;a
+href="https://github.com/berasaikat/Exploratory-Data-Analysis-on-different-data-sets-in-R"
+target="_blank"
+>Browse the datasets and R scripts&lt;/a>&lt;/p></description></item><item><title>From handwritten digits to clothing images</title><link>https://berasaikat.github.io/projects/mnist/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://berasaikat.github.io/projects/mnist/</guid><description>&lt;p>A handwritten digit and a picture of a shoe can both fit in a 28 × 28 grayscale image. That common format let me compare the same network architectures across two different classification tasks.&lt;/p>
+&lt;p>I started with fully connected networks, then used convolutions to learn local patterns. Both datasets have ten classes, so the output layer stayed the same.&lt;/p>
+&lt;table>
+&lt;thead>
+&lt;tr>
+&lt;th>Convolutional network&lt;/th>
+&lt;th style="text-align: right">Total parameters&lt;/th>
+&lt;/tr>
+&lt;/thead>
+&lt;tbody>
+&lt;tr>
+&lt;td>ReLU with a hidden layer&lt;/td>
+&lt;td style="text-align: right">454,410&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>Sigmoid with batch normalisation&lt;/td>
+&lt;td style="text-align: right">455,346&lt;/td>
+&lt;/tr>
+&lt;/tbody>
+&lt;/table>
+&lt;p>The second configuration changes both the activation and the normalisation. A comparison of those two runs alone can’t isolate either change.&lt;/p></description></item><item><title>Comparing time-series models for TCS shares</title><link>https://berasaikat.github.io/projects/tsatcs/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://berasaikat.github.io/projects/tsatcs/</guid><description>&lt;p>The daily BSE records in this study run from &lt;strong>25 August 2004 to 31 December 2021&lt;/strong>. I examined how trend removal affected the remaining variation in Tata Consultancy Services share prices.&lt;/p>
+&lt;h2 class="relative group">From trend estimates to diagnostics
+&lt;div id="from-trend-estimates-to-diagnostics" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700 !no-underline" href="#from-trend-estimates-to-diagnostics" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>I compared moving averages and fitted curves, then explored ARIMA, seasonal ARIMA, vector autoregression, unobserved components and dynamic factor models.&lt;/p>
+&lt;p>For the differenced weighted average price series, I checked predictions at positions 700 through 1,000 against the observed changes. Root mean squared error puts more weight on large misses. Residual plots help reveal patterns in those misses that one number can hide.&lt;/p></description></item><item><title>Federated Bayesian media mix modelling</title><link>https://berasaikat.github.io/projects/federated/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://berasaikat.github.io/projects/federated/</guid><description>&lt;p>Can several teams learn how advertising affects sales while keeping their weekly records private? In one synthetic experiment, the estimated coefficient for paid search changed sign between the final two rounds. That made it worth looking at uncertainty before interpreting the result.&lt;/p>
+&lt;h2 class="relative group">How the teams share information
+&lt;div id="how-the-teams-share-information" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700 !no-underline" href="#how-the-teams-share-information" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;div class="pipeline" role="group" aria-label="Federated modelling cycle">
+&lt;div>&lt;strong>Prior&lt;/strong>Language model suggests a range for each channel&lt;/div>
+&lt;div>&lt;strong>Local fit&lt;/strong>Each team updates the estimates with its own data&lt;/div>
+&lt;div>&lt;strong>Private sharing&lt;/strong>Noise limits the precision of shared summaries&lt;/div>
+&lt;div>&lt;strong>Aggregation&lt;/strong>Combined estimates inform the next round&lt;/div>
+&lt;/div>
+&lt;p>I used NumPyro and JAX to fit local Bayesian models. Each participant keeps its weekly revenue and spending on paid search, social media, TV and outdoor advertising. The aggregator receives summaries of the fitted distributions. A privacy accountant tracks the cost of successive releases.&lt;/p></description></item><item><title>How unusual was Nvidia’s earnings move?</title><link>https://berasaikat.github.io/projects/strata/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://berasaikat.github.io/projects/strata/</guid><description>&lt;p>On 25 May 2023, Nvidia’s log return was &lt;strong>21.81%&lt;/strong>. A model fitted to its historical relationship with the market predicted &lt;strong>1.81%&lt;/strong>. How much of the gap persisted over the following ten trading days?&lt;/p>
+&lt;figure class="event-chart">
+&lt;div class="chart-head">&lt;span class="eyebrow">Strata &amp;nbsp;/&amp;nbsp; Equity markets&lt;/span>
+&lt;button class="expand" aria-label="Enlarge chart" title="Enlarge chart">
+&lt;svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6">&lt;path d="M3 8V3h5 M12 3h5v5 M17 12v5h-5 M8 17H3v-5"/>&lt;/svg>
+&lt;/button>
+&lt;/div>
+&lt;h2>How unusual was Nvidia’s move?&lt;/h2>
+&lt;div class="legend">&lt;span>Cumulative abnormal return&lt;/span>&lt;span>95% band&lt;/span>&lt;/div>
+&lt;div class="plot">
+&lt;svg viewBox="0 0 566 282" role="img" aria-label="NVDA cumulative abnormal log return jumps from 5.50% to 25.50% on 25 May, above the 95% band. It ends at 19.47% inside the band.">
+&lt;path class="gridline" d="M56 26H536"/>
+&lt;text x="45" y="31" text-anchor="end">30%&lt;/text>
+&lt;path class="gridline" d="M56 66H536"/>
+&lt;text x="45" y="71" text-anchor="end">20%&lt;/text>
+&lt;path class="gridline" d="M56 106H536"/>
+&lt;text x="45" y="111" text-anchor="end">10%&lt;/text>
+&lt;path class="baseline" d="M56 146H536"/>
+&lt;text x="45" y="151" text-anchor="end">0%&lt;/text>
+&lt;path class="gridline" d="M56 186H536"/>
+&lt;text x="45" y="191" text-anchor="end">-10%&lt;/text>
+&lt;path class="gridline" d="M56 226H536"/>
+&lt;text x="45" y="231" text-anchor="end">-20%&lt;/text>
+&lt;polygon points="56,128.69 80,121.37 104,115.66 128,110.74 152,106.34 176,102.19 200,98.45 224,94.88 248,91.58 272,88.34 296,85.17 320,82.00 344,79.04 368,76.21 392,73.27 416,70.25 440,67.58 464,64.87 488,62.32 512,59.61 536,57.02 536,234.98 512,232.39 488,229.68 464,227.13 440,224.42 416,221.75 392,218.73 368,215.79 344,212.96 320,210.00 296,206.83 272,203.66 248,200.42 224,197.12 200,193.55 176,189.81 152,185.66 128,181.26 104,176.34 80,170.63 56,163.31" class="interval"/>
+&lt;polyline points="56,128.69 80,121.37 104,115.66 128,110.74 152,106.34 176,102.19 200,98.45 224,94.88 248,91.58 272,88.34 296,85.17 320,82.00 344,79.04 368,76.21 392,73.27 416,70.25 440,67.58 464,64.87 488,62.32 512,59.61 536,57.02" class="boundary"/>&lt;polyline points="536,234.98 512,232.39 488,229.68 464,227.13 440,224.42 416,221.75 392,218.73 368,215.79 344,212.96 320,210.00 296,206.83 272,203.66 248,200.42 224,197.12 200,193.55 176,189.81 152,185.66 128,181.26 104,176.34 80,170.63 56,163.31" class="boundary"/>
+&lt;path d="M296 24V245" class="event-day"/>
+&lt;polyline points="56,149.25 80,151.92 104,146.46 128,137.91 152,134.88 176,123.48 200,127.94 224,129.76 248,127.45 272,123.99 296,43.98 320,44.54 344,33.42 368,52.74 392,40.67 416,56.94 440,57.37 464,64.78 488,74.74 512,69.01 536,68.11" class="series"/>
+&lt;circle cx="296" cy="44" r="5" class="point"/>
+&lt;text class="" x="56" y="270" text-anchor="middle">11 May&lt;/text>
+&lt;text class="extra-tick" x="176" y="270" text-anchor="middle">18 May&lt;/text>
+&lt;text class="event-label" x="296" y="270" text-anchor="middle">25 May&lt;/text>
+&lt;text class="extra-tick" x="416" y="270" text-anchor="middle">2 Jun&lt;/text>
+&lt;text class="" x="536" y="270" text-anchor="middle">9 Jun&lt;/text>
+&lt;g class="cursor" visibility="hidden">&lt;path d="M0 24V245"/>&lt;circle r="5" class="point"/>&lt;/g>
+&lt;/svg>
+&lt;input aria-label="Inspect trading session" aria-valuetext="25 May 2023, 25.50%" type="range" min="0" max="20" value="10" data-study="[{&amp;#34;band&amp;#34;:4.328,&amp;#34;car&amp;#34;:-0.812,&amp;#34;date&amp;#34;:&amp;#34;2023-05-11&amp;#34;,&amp;#34;day&amp;#34;:-10},{&amp;#34;band&amp;#34;:6.158,&amp;#34;car&amp;#34;:-1.479,&amp;#34;date&amp;#34;:&amp;#34;2023-05-12&amp;#34;,&amp;#34;day&amp;#34;:-9},{&amp;#34;band&amp;#34;:7.586,&amp;#34;car&amp;#34;:-0.116,&amp;#34;date&amp;#34;:&amp;#34;2023-05-15&amp;#34;,&amp;#34;day&amp;#34;:-8},{&amp;#34;band&amp;#34;:8.814,&amp;#34;car&amp;#34;:2.022,&amp;#34;date&amp;#34;:&amp;#34;2023-05-16&amp;#34;,&amp;#34;day&amp;#34;:-7},{&amp;#34;band&amp;#34;:9.916,&amp;#34;car&amp;#34;:2.779,&amp;#34;date&amp;#34;:&amp;#34;2023-05-17&amp;#34;,&amp;#34;day&amp;#34;:-6},{&amp;#34;band&amp;#34;:10.952,&amp;#34;car&amp;#34;:5.631,&amp;#34;date&amp;#34;:&amp;#34;2023-05-18&amp;#34;,&amp;#34;day&amp;#34;:-5},{&amp;#34;band&amp;#34;:11.888,&amp;#34;car&amp;#34;:4.514,&amp;#34;date&amp;#34;:&amp;#34;2023-05-19&amp;#34;,&amp;#34;day&amp;#34;:-4},{&amp;#34;band&amp;#34;:12.779,&amp;#34;car&amp;#34;:4.06,&amp;#34;date&amp;#34;:&amp;#34;2023-05-22&amp;#34;,&amp;#34;day&amp;#34;:-3},{&amp;#34;band&amp;#34;:13.604,&amp;#34;car&amp;#34;:4.637,&amp;#34;date&amp;#34;:&amp;#34;2023-05-23&amp;#34;,&amp;#34;day&amp;#34;:-2},{&amp;#34;band&amp;#34;:14.415,&amp;#34;car&amp;#34;:5.503,&amp;#34;date&amp;#34;:&amp;#34;2023-05-24&amp;#34;,&amp;#34;day&amp;#34;:-1},{&amp;#34;band&amp;#34;:15.207,&amp;#34;car&amp;#34;:25.504,&amp;#34;date&amp;#34;:&amp;#34;2023-05-25&amp;#34;,&amp;#34;day&amp;#34;:0},{&amp;#34;band&amp;#34;:16,&amp;#34;car&amp;#34;:25.364,&amp;#34;date&amp;#34;:&amp;#34;2023-05-26&amp;#34;,&amp;#34;day&amp;#34;:1},{&amp;#34;band&amp;#34;:16.741,&amp;#34;car&amp;#34;:28.144,&amp;#34;date&amp;#34;:&amp;#34;2023-05-30&amp;#34;,&amp;#34;day&amp;#34;:2},{&amp;#34;band&amp;#34;:17.448,&amp;#34;car&amp;#34;:23.315,&amp;#34;date&amp;#34;:&amp;#34;2023-05-31&amp;#34;,&amp;#34;day&amp;#34;:3},{&amp;#34;band&amp;#34;:18.183,&amp;#34;car&amp;#34;:26.333,&amp;#34;date&amp;#34;:&amp;#34;2023-06-01&amp;#34;,&amp;#34;day&amp;#34;:4},{&amp;#34;band&amp;#34;:18.937,&amp;#34;car&amp;#34;:22.264,&amp;#34;date&amp;#34;:&amp;#34;2023-06-02&amp;#34;,&amp;#34;day&amp;#34;:5},{&amp;#34;band&amp;#34;:19.605,&amp;#34;car&amp;#34;:22.157,&amp;#34;date&amp;#34;:&amp;#34;2023-06-05&amp;#34;,&amp;#34;day&amp;#34;:6},{&amp;#34;band&amp;#34;:20.282,&amp;#34;car&amp;#34;:20.304,&amp;#34;date&amp;#34;:&amp;#34;2023-06-06&amp;#34;,&amp;#34;day&amp;#34;:7},{&amp;#34;band&amp;#34;:20.921,&amp;#34;car&amp;#34;:17.815,&amp;#34;date&amp;#34;:&amp;#34;2023-06-07&amp;#34;,&amp;#34;day&amp;#34;:8},{&amp;#34;band&amp;#34;:21.597,&amp;#34;car&amp;#34;:19.248,&amp;#34;date&amp;#34;:&amp;#34;2023-06-08&amp;#34;,&amp;#34;day&amp;#34;:9},{&amp;#34;band&amp;#34;:22.244,&amp;#34;car&amp;#34;:19.473,&amp;#34;date&amp;#34;:&amp;#34;2023-06-09&amp;#34;,&amp;#34;day&amp;#34;:10}]">
+&lt;/div>
+&lt;div class="chart-value">&lt;span>NVDA vs SPY&lt;/span>&lt;output>25 May 2023 · +25.50%&lt;/output>&lt;/div>
+&lt;figcaption>Nvidia’s abnormal log return was 20 percentage points on the first trading day after earnings. &lt;a href="https://berasaikat.github.io/data/nvda-event.csv" download>Download chart data (CSV)&lt;/a>&lt;/figcaption>
+&lt;/figure>
+&lt;dialog class="chart-dialog" aria-label="Expanded event study">&lt;/dialog>
+&lt;h2 class="relative group">Why 25 May?
+&lt;div id="why-25-may" class="anchor">&lt;/div>
+&lt;span
+class="absolute top-0 w-6 transition-opacity opacity-0 ltr:-left-6 rtl:-right-6 not-prose group-hover:opacity-100">
+&lt;a class="group-hover:text-primary-300 dark:group-hover:text-neutral-700 !no-underline" href="#why-25-may" aria-label="Anchor">#&lt;/a>
+&lt;/span>
+&lt;/h2>
+&lt;p>&lt;a
+href="https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-first-quarter-fiscal-2024"
+target="_blank"
+>Nvidia reported first-quarter results&lt;/a> after the close on 24 May. Strata assigns an after-hours announcement to the next trading session. I used 25 May as day zero and followed NVDA from ten sessions before to ten sessions after, 11 May to 9 June.&lt;/p></description></item></channel></rss>
